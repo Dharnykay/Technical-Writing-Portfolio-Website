@@ -143,19 +143,168 @@
           </header>
 
           <div class="writing-grid">
-            <article class="writing-card writing-card--featured">
+            <a
+              class="writing-card writing-card--featured writing-card--linked"
+              href="https://medium.com/@danielkayode/same-vlan-different-ip-network-troubleshooting-a-connectivity-issue-4b9e975ddbaf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <div class="writing-art writing-art--featured" aria-hidden="true">
                 <span class="writing-art__badge">Featured Story</span>
-                <svg viewBox="0 0 800 300" preserveAspectRatio="none">
+                <svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMid meet">
+                  <text class="writing-art__network-caption" x="76" y="63">
+                    L3 HOST ADDRESSING
+                  </text>
+                  <text
+                    class="writing-art__network-caption"
+                    x="724"
+                    y="63"
+                    text-anchor="end"
+                  >
+                    SHARED L2 SEGMENT
+                  </text>
+                  <rect
+                    class="writing-art__network-zone"
+                    x="54"
+                    y="82"
+                    width="692"
+                    height="166"
+                    rx="18"
+                  />
+                  <text
+                    class="writing-art__network-vlan"
+                    x="400"
+                    y="232"
+                    text-anchor="middle"
+                  >
+                    VLAN 20
+                  </text>
                   <path
-                    class="writing-art__curve"
-                    d="M80 142 C190 85 265 105 360 173 S520 285 575 245 C605 224 602 120 590 58"
+                    class="writing-art__network-link"
+                    d="M228 157H320M480 157H572"
+                  />
+                  <rect
+                    class="writing-art__network-host"
+                    x="76"
+                    y="120"
+                    width="152"
+                    height="74"
+                    rx="10"
+                  />
+                  <circle
+                    class="writing-art__network-port"
+                    cx="96"
+                    cy="140"
+                    r="4"
+                  />
+                  <text class="writing-art__network-host-label" x="110" y="144">
+                    WORKSTATION A
+                  </text>
+                  <text class="writing-art__network-ip" x="96" y="173">
+                    192.168.10.24/24
+                  </text>
+                  <rect
+                    class="writing-art__network-switch"
+                    x="320"
+                    y="119"
+                    width="160"
+                    height="76"
+                    rx="12"
                   />
                   <path
-                    class="writing-art__curve writing-art__curve--dotted"
-                    d="M78 43 C180 168 260 176 365 91 S530 38 590 129"
+                    class="writing-art__network-switch-mark"
+                    d="M354 151h20m-10-10v20m62-10h20m-10-10v20"
                   />
-                  <circle class="writing-art__node" cx="360" cy="91" r="8" />
+                  <circle
+                    class="writing-art__network-switch-port"
+                    cx="350"
+                    cy="176"
+                    r="3"
+                  />
+                  <circle
+                    class="writing-art__network-switch-port"
+                    cx="363"
+                    cy="176"
+                    r="3"
+                  />
+                  <circle
+                    class="writing-art__network-switch-port"
+                    cx="376"
+                    cy="176"
+                    r="3"
+                  />
+                  <circle
+                    class="writing-art__network-switch-port"
+                    cx="424"
+                    cy="176"
+                    r="3"
+                  />
+                  <circle
+                    class="writing-art__network-switch-port"
+                    cx="437"
+                    cy="176"
+                    r="3"
+                  />
+                  <circle
+                    class="writing-art__network-switch-port"
+                    cx="450"
+                    cy="176"
+                    r="3"
+                  />
+                  <text
+                    class="writing-art__network-switch-label"
+                    x="400"
+                    y="139"
+                    text-anchor="middle"
+                  >
+                    L2 SWITCH
+                  </text>
+                  <rect
+                    class="writing-art__network-host"
+                    x="572"
+                    y="120"
+                    width="152"
+                    height="74"
+                    rx="10"
+                  />
+                  <circle
+                    class="writing-art__network-port"
+                    cx="592"
+                    cy="140"
+                    r="4"
+                  />
+                  <text class="writing-art__network-host-label" x="606" y="144">
+                    WORKSTATION B
+                  </text>
+                  <text
+                    class="writing-art__network-ip writing-art__network-ip--mismatch"
+                    x="592"
+                    y="173"
+                  >
+                    192.168.20.18/24
+                  </text>
+                  <circle
+                    class="writing-art__network-alert"
+                    cx="544"
+                    cy="157"
+                    r="11"
+                  />
+                  <text
+                    class="writing-art__network-alert-mark"
+                    x="544"
+                    y="162"
+                    text-anchor="middle"
+                  >
+                    !
+                  </text>
+                  <text
+                    class="writing-art__network-note"
+                    x="544"
+                    y="216"
+                    text-anchor="middle"
+                  >
+                    SUBNET MISMATCH
+                  </text>
                 </svg>
               </div>
               <div class="writing-card__body">
@@ -164,30 +313,225 @@
                   <time datetime="2024-12-30">30th December 2024</time>
                 </div>
                 <h3 class="writing-card__title writing-card__title--featured">
-                  Subnet Mismatches Across Shared VLANs: Troubleshooting L2/L3
-                  Isolation
+                  Troubleshooting Subnet Mismatches Across Shared VLANs
                 </h3>
                 <p class="writing-card__description">
                   An IT support walkthrough investigating L2 switch
                   configuration versus L3 host addressing to resolve silent
                   connectivity drops between local workstations.
                 </p>
-                <a class="cta-link" href="#writing">
+                <span class="cta-link">
                   READ FULL STORY <span aria-hidden="true">↗</span>
-                </a>
+                </span>
               </div>
-            </article>
+            </a>
 
             <div class="writing-grid__secondary">
-              <article class="writing-card">
+              <a
+                class="writing-card writing-card--linked"
+                href="https://medium.com/@danielkayode/trunking-vlan-trunking-from-the-ground-up-41291aeacb50"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <div class="writing-art writing-art--layers" aria-hidden="true">
                   <span class="writing-art__layer-title">LAYER 1 NETWORKS</span>
                   <span class="writing-art__badge writing-art__badge--guide"
                     >GUIDE</span
                   >
-                  <svg class="writing-art__stack-icon" viewBox="0 0 48 48">
-                    <path d="m24 8 15 8-15 8-15-8 15-8Z" />
-                    <path d="m9 24 15 8 15-8M9 32l15 8 15-8" />
+                  <svg
+                    class="writing-art__trunk-diagram"
+                    viewBox="0 0 600 156"
+                    preserveAspectRatio="xMidYMid meet"
+                  >
+                    <path
+                      class="trunk-diagram__access-link"
+                      d="M205 83h20M484 83h20"
+                    />
+                    <path class="trunk-diagram__trunk-cable" d="M319 83h71" />
+                    <rect
+                      class="trunk-diagram__endpoint"
+                      x="149"
+                      y="63"
+                      width="56"
+                      height="40"
+                      rx="5"
+                    />
+                    <path
+                      class="trunk-diagram__endpoint-mark"
+                      d="M163 72h28v17h-28zM170 94h14"
+                    />
+                    <text
+                      class="trunk-diagram__label"
+                      x="177"
+                      y="115"
+                      text-anchor="middle"
+                    >
+                      ACCESS VLAN 10
+                    </text>
+                    <rect
+                      class="trunk-diagram__endpoint"
+                      x="504"
+                      y="63"
+                      width="56"
+                      height="40"
+                      rx="5"
+                    />
+                    <path
+                      class="trunk-diagram__endpoint-mark"
+                      d="M518 72h28v17h-28zM525 94h14"
+                    />
+                    <text
+                      class="trunk-diagram__label"
+                      x="532"
+                      y="115"
+                      text-anchor="middle"
+                    >
+                      ACCESS VLAN 20
+                    </text>
+                    <rect
+                      class="trunk-diagram__switch"
+                      x="215"
+                      y="59"
+                      width="104"
+                      height="48"
+                      rx="6"
+                    />
+                    <path
+                      class="trunk-diagram__switch-mark"
+                      d="M232 74h70M232 83h70"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="236"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="246"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="256"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="266"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <text
+                      class="trunk-diagram__switch-label"
+                      x="267"
+                      y="69"
+                      text-anchor="middle"
+                    >
+                      L2 SWITCH 01
+                    </text>
+                    <rect
+                      class="trunk-diagram__switch"
+                      x="390"
+                      y="59"
+                      width="94"
+                      height="48"
+                      rx="6"
+                    />
+                    <path
+                      class="trunk-diagram__switch-mark"
+                      d="M405 74h64M405 83h64"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="409"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="419"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="429"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <circle
+                      class="trunk-diagram__port"
+                      cx="439"
+                      cy="96"
+                      r="2.5"
+                    />
+                    <text
+                      class="trunk-diagram__switch-label"
+                      x="437"
+                      y="69"
+                      text-anchor="middle"
+                    >
+                      L2 SWITCH 02
+                    </text>
+                    <rect
+                      class="trunk-diagram__tag"
+                      x="329"
+                      y="44"
+                      width="52"
+                      height="17"
+                      rx="3"
+                    />
+                    <text
+                      class="trunk-diagram__tag-label"
+                      x="355"
+                      y="56"
+                      text-anchor="middle"
+                    >
+                      802.1Q
+                    </text>
+                    <rect
+                      class="trunk-diagram__frame"
+                      x="330"
+                      y="70"
+                      width="25"
+                      height="12"
+                      rx="2"
+                    />
+                    <text
+                      class="trunk-diagram__frame-label"
+                      x="347"
+                      y="79"
+                      text-anchor="middle"
+                    >
+                      10
+                    </text>
+                    <rect
+                      class="trunk-diagram__frame"
+                      x="354"
+                      y="85"
+                      width="25"
+                      height="12"
+                      rx="2"
+                    />
+                    <text
+                      class="trunk-diagram__frame-label"
+                      x="371"
+                      y="94"
+                      text-anchor="middle"
+                    >
+                      20
+                    </text>
+                    <text
+                      class="trunk-diagram__vlan"
+                      x="354"
+                      y="109"
+                      text-anchor="middle"
+                    >
+                      VLAN 10 / 20 TAGGED
+                    </text>
                   </svg>
                 </div>
                 <div class="writing-card__body">
@@ -204,13 +548,18 @@
                     multi-switch interconnections to eliminate broadcast storms
                     and reduce cabling overhead.
                   </p>
-                  <a class="cta-link" href="#writing">
+                  <span class="cta-link">
                     EXPLORE GUIDE <span aria-hidden="true">↗</span>
-                  </a>
+                  </span>
                 </div>
-              </article>
+              </a>
 
-              <article class="writing-card">
+              <a
+                class="writing-card writing-card--linked"
+                href="https://medium.com/@danielkayode/understanding-how-routers-handle-subnetted-networks-6f672e22b248"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <div
                   class="writing-art writing-art--worldcoin"
                   aria-hidden="true"
@@ -247,11 +596,11 @@
                   <h3 class="writing-card__title">
                     Understanding How Routers Handle Subnetted Networks
                   </h3>
-                  <a class="cta-link" href="#writing">
+                  <span class="cta-link">
                     READ ANALYSIS <span aria-hidden="true">↗</span>
-                  </a>
+                  </span>
                 </div>
-              </article>
+              </a>
             </div>
           </div>
         </div>

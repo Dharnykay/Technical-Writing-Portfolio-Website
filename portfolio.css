@@ -745,6 +745,116 @@ textarea {
   height: 100%;
 }
 
+.writing-card--linked {
+  cursor: pointer;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.writing-card--linked:hover,
+.writing-card--linked:focus-visible {
+  border-color: #b8b8b2;
+  box-shadow: 0 8px 20px rgba(17, 24, 39, 0.08);
+  transform: translateY(-2px);
+}
+
+.writing-card--linked:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 3px;
+}
+
+.writing-art__network-caption,
+.writing-art__network-vlan,
+.writing-art__network-host-label,
+.writing-art__network-ip,
+.writing-art__network-switch-label,
+.writing-art__network-note,
+.writing-art__network-alert-mark {
+  font-family: var(--font-monospace);
+}
+
+.writing-art__network-caption {
+  fill: #d1d5db;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.writing-art__network-zone {
+  fill: #20262f;
+  stroke: #626b75;
+  stroke-width: 1.5;
+}
+
+.writing-art__network-vlan,
+.writing-art__network-note {
+  fill: #9ca3af;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.writing-art__network-link {
+  fill: none;
+  stroke: #87909b;
+  stroke-width: 3;
+  stroke-dasharray: 7 7;
+  vector-effect: non-scaling-stroke;
+}
+
+.writing-art__network-host {
+  fill: #111827;
+  stroke: #7a8491;
+  stroke-width: 1.5;
+}
+
+.writing-art__network-port,
+.writing-art__network-switch-port {
+  fill: #22c55e;
+}
+
+.writing-art__network-host-label,
+.writing-art__network-switch-label {
+  fill: #e5e7eb;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.writing-art__network-ip {
+  fill: #60a5fa;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.writing-art__network-ip--mismatch {
+  fill: #f87171;
+}
+
+.writing-art__network-switch {
+  fill: #28313d;
+  stroke: #7a8491;
+  stroke-width: 1.5;
+}
+
+.writing-art__network-switch-mark {
+  fill: none;
+  stroke: #60a5fa;
+  stroke-width: 2;
+}
+
+.writing-art__network-alert {
+  fill: #ef4444;
+}
+
+.writing-art__network-alert-mark {
+  fill: #fff;
+  font-size: 14px;
+  font-weight: 800;
+}
+
 .writing-art__curve {
   fill: none;
   stroke: #a3a3a3;
@@ -813,6 +923,57 @@ textarea {
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 2.5;
+}
+
+.writing-art__trunk-diagram {
+  width: 100%;
+  height: 100%;
+}
+
+.trunk-diagram__access-link,
+.trunk-diagram__trunk-cable,
+.trunk-diagram__switch-mark,
+.trunk-diagram__endpoint-mark,
+.trunk-diagram__frame-mark {
+  fill: none;
+  stroke: #07351a;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.trunk-diagram__trunk-cable {
+  stroke: #eaffef;
+  stroke-width: 5;
+  stroke-dasharray: 8 5;
+}
+
+.trunk-diagram__endpoint,
+.trunk-diagram__switch {
+  fill: rgba(7, 53, 26, 0.22);
+  stroke: #07351a;
+  stroke-width: 1.5;
+}
+
+.trunk-diagram__port {
+  fill: #eaffef;
+}
+
+.trunk-diagram__label,
+.trunk-diagram__switch-label,
+.trunk-diagram__tag-label,
+.trunk-diagram__frame-label,
+.trunk-diagram__vlan {
+  fill: #07351a;
+  font-family: var(--font-monospace);
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.trunk-diagram__tag,
+.trunk-diagram__frame {
+  fill: #eaffef;
+  stroke: #07351a;
+  stroke-width: 1;
 }
 
 .writing-art--worldcoin {
